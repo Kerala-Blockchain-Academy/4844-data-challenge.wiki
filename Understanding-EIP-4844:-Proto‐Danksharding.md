@@ -163,6 +163,9 @@ Blob gas accounts only for the blob space consumed by a transaction. In addition
 Though the blob allows more extensive storage at lower cost, the current inclusion of blobs has not caused any significant changes to the gas usage.  
 
 ## Conclusion
+The Dencun Upgrade signifies a massive jump in Ethereum’s attempts to become a scalable and cost-effective public blockchain. Proto-Danksharding will be a significant upgrade in Ethereum history. The above-mentioned analysis confirms the increase in the adoption of blobs. This broad adoption signifies the role of Ethereum as a settlement layer for L2 protocols.  Adjusting the blob base fee manages the dynamic blob inclusion rates and helps avoid network congestion. 
+  
+The adoption of 4844 can reduce transaction costs and improve network throughput and scalability. EIP-4844, along with the other updates collectively, is expected to cause an increase in the user base of Ethereum.
 
 
 ## References
