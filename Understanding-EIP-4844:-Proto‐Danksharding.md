@@ -142,6 +142,8 @@ The recent trend shows a consistent and increased frequency in the number of blo
 
 This continued blob usage denotes its acceptance by the Ethereum community.
 
+A study on EIP-4844's effect on consensus, focusing on fork frequency, revealed a possible increase in forks within blocks 19298476 to 20015665, although no consistent upward trend was observed. A notable spike in fork rate coincided with EIP-4844's implementation but was later attributed to an implementation bug. Further analysis is needed for a more comprehensive understanding; the analysis code is available [here](https://colab.research.google.com/drive/1RCdWuFqUv2lTJMFwQMADCxEVkA-Ld8eR?usp=sharing)
+
 ### Adoption
 
 Within the first month itself all major L2 providers such as Base, Arbitrum, OP Mainnet, Scroll, Linea, zkSync, StarkNet has adopted blob transactions.
