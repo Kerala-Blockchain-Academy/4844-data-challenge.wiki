@@ -34,7 +34,7 @@ EIP-4844 introduces a new kind of transaction type that accepts “blobs” of d
 Blob stands for “binary large objects”, which refer to dynamic memory spaces. A blob can store 4096 elements of 32 bytes each, with a long-term maximum of 16 blobs per block, thereby allowing 4096 * 32 bytes * 16 per block = 2 MiB per block maximum [ref](https://www.eip4844.com/). The maximum number of blobs allowed per block can initially be low and increase in future network upgrades [ref](https://www.eip4844.com/).
 
 <div align="center">
-<img src="https://github.com/ananthanir/4844/assets/25743008/21c39d19-9d1a-497e-876a-2b8e6f4c1950" alt="Cartoon ProtoDanksharding" width="50%" height="50%">
+<img src="https://github.com/Kerala-Blockchain-Academy/4844-data-challenge/assets/25743008/e82e2f11-ae17-41f0-9e18-56d66aef98ad" alt="Cartoon ProtoDanksharding" width="50%" height="50%">
 </div>
 
 Proto-Danksharding says that the rollup data can be stored in blobs, and these blobs can be stored in the consensus client (beacon node).  According to Proto-Danksharding, rollup data can be stored in blobs within the beacon nodes. Despite their potential size, these blobs are relatively inexpensive to transact because they are managed by the consensus layer rather than Ethereum's computationally expensive execution layer.
@@ -43,8 +43,7 @@ Proto-Danksharding says that the rollup data can be stored in blobs, and these b
 The rollup requires the data stored in the blob to verify transaction execution. However, this data does not need to be available indefinitely and will be automatically deleted after a period (currently 2 weeks). Additionally, the blob data isn't accessible by the EVM, which reduces costs.
 
 <div align="center">
-<img src="https://github.com/ananthanir/4844/assets/25743008/f4b694cd-5ddc-41d6-aee5-1a1c53bace86" width="80%" height="80%">
-</div>
+<img src="https://github.com/Kerala-Blockchain-Academy/4844-data-challenge/assets/25743008/59376767-fdc7-4e37-890e-57142e86f562" width="80%" height="80%">
 
 Did you know the blob storage cost is measured using a separate metering mechanism? This is called data gas; where 1 byte = 1 data gas that will be priced using a specific pricing logic. This price is lower compared to the normal [gas](https://medium.com/@kbaiiitmk/how-the-gas-fuels-ethereum-blockchain-84dce1f0c7c7) price reducing the transaction cost. The rollups are expected to post a commitment to their transaction data on-chain and the data itself within the blobs. The commitment will be accessible to EVM and persist, whereas the transaction data in the blobs will be periodically pruned. If blob data is to be stored forever, it will shoot up the storage requirements of the consensus client. Since the blob data is non-persistant, the storage cost is also lower.
 
