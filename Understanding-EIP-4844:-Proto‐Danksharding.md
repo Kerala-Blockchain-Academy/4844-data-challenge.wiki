@@ -1,10 +1,10 @@
 <div align="justify">
 Ethereum has been known for its versatility and extensive range of applications since its inception. With the rise in popularity and transaction surge, Ethereum has to adapt to the increased transaction volume and scale further. Scalability is looked forward to as a significant opportunity for Ethereum, and to seize this, Ethereum proposed several upgrades, including the transition from Proof of Work (PoW) to Proof of Stake (PoS), shard chains and more. These advancements are poised to increase the network's capacity and efficiency, making it more scalable and capable of handling more transactions without compromising security or decentralisation.
 
-## Enter ''The Merge''
-Before The Merge, Ethereum's block times were around 15-20 seconds, serving an average of [10–12 transactions per second (tps](https://etherscan.io/)). The Merge was a highly anticipated and significant upgrade for Ethereum Blockchain. The most notable change brought by The Merge was a dramatic reduction in energy consumption by transitioning from Proof-of-Work to Proof-of-Stake. Estimates suggest that Ethereum's energy usage dropped by over[ 99.95%](https://ethereum.org/en/roadmap/merge/) and fixed the block time to 12 seconds, hence, improving the tps. This transition required a significant change in the Ethereum client structure. Ethereum node now consists of two components: execution client- which manages the EVM operations, and consensus client- which manages the proof of stake consensus.  
+## Enter [The Merge](https://medium.com/blockchain-stories/the-merge-whats-next-for-ethereum-eth-in-2023-350c07f5d0e3)
+Before The Merge, Ethereum's block times were around 15-20 seconds, serving an average of [10–12 transactions per second (tps](https://etherscan.io/)). The Merge was a highly anticipated and significant upgrade for Ethereum Blockchain. The most notable change brought by The Merge was a dramatic reduction in energy consumption by [transitioning from Proof-of-Work to Proof-of-Stake](https://medium.com/blockchain-stories/ethereum-2-0-the-beacon-chain-d669fa65e50d). Estimates suggest that Ethereum's energy usage dropped by over[ 99.95%](https://ethereum.org/en/roadmap/merge/) and fixed the block time to 12 seconds, hence, improving the tps. This transition required a significant change in the Ethereum client structure. Ethereum node now consists of two components: execution client- which manages the EVM operations, and consensus client- which manages the proof of stake consensus.  
 
-## What plans after Merge?
+## What plans after [Merge](https://medium.com/blockchain-stories/insight-to-ethereum-post-merge-upgrades-64a33f473187)?
 As a conscious step towards improving the network architecture, Ethereum proposed the concept of sharding in the network. The original idea of sharding involves creating multiple parallel chains, called shards, that run alongside the main chain. Each shard handles a portion of the transactions on the Ethereum blockchain with its own group of validators. With the workload division among shards, each node has less to do, speeding up the overall process in the network. However, implementing sharding is complex and takes a significant amount of time.
 
 While research on sharding was advancing, [smart contract developers](https://github.com/Kerala-Blockchain-Academy/ethereum-developer-program/wiki) were searching for a quick fix, which resulted in the evolution of Layer 2 solutions, fondly called the L2. The L2, like Rollups, took the scalability opportunity further. Rollups moved the transaction processing off-chain while maintaining the security and decentralisation of the Ethereum main chain. Rollups bundle multiple transactions into a single batch, which is then committed to the Ethereum main chain, exponentially reducing the on-chain load and increasing throughput.
@@ -12,11 +12,11 @@ While research on sharding was advancing, [smart contract developers](https://gi
 
 ## Rollups - The Road To Scalability
 
-Rollups are special applications that run on top of Ethereum. They come with a separate chain, with their own network of nodes and a consensus mechanism. The rollup chain executes the Ethereum transactions on its chain, “rolls” them up into one batch, and stores the results in the blockchain.
+[Rollups](https://kbaiiitmk.medium.com/scaling-the-ethereum-using-rollups-layer-2-a9b488ca2fe) are special applications that run on top of Ethereum. They come with a separate chain, with their own network of nodes and a consensus mechanism. The rollup chain executes the Ethereum transactions on its chain, “rolls” them up into one batch, and stores the results in the blockchain.
 
 In order to ensure the validity of transactions processed off the Ethereum main chain, rollups use cryptographic proofs. Based on the nature of cryptographic proofs, the rollups are classified like Zero-Knowledge Rollups, Optimistic Rollups, etc. Zero-Knowledge Rollups (zk-rollups) use proofs that show the transactions are valid without revealing the details, and Optimistic Rollups assume transactions are valid unless challenged with fraud proofs if someone suspects an error. 
 
-The rollup manages the expensive and computationally-intensive data processing while using Ethereum to store only the relevant proofs. It also avails calldata, the least expensive data location in smart contracts, where the function arguments are stored. The users can thus perform transactions at a lower cost. 
+The rollup manages the expensive and computationally-intensive data processing while using Ethereum to store only the relevant proofs. It also avails calldata, the least expensive data location in [smart contracts](https://medium.com/blockchain-stories/the-story-of-an-ethereum-smart-contract-e0df5c526724), where the function arguments are stored. The users can thus perform transactions at a lower cost. 
 
 Around 97% of the fees on a rollup are related to calldata of Ethereum. These costs stem from the Ethereum node's necessity to process data, which remains on the chain forever. However, rollups do not need to keep this data on-chain for extended periods. After providing sufficient time to verify the rollup transaction, rollup operators or other users can store the data off-chain.
 
@@ -25,13 +25,13 @@ Rollups will become more affordable if the cost of data storage on Ethereum decr
 
 ## Danksharding: A Revolutionary Update of Ethereum
 
-The Danksharding refers to an updated sharding design. Danksharding supports rollups by providing a separate cheaper space for storing its data. The current sharding design, EIP-4844, known as Proto-Danksharding, is an intermediary version of Danksharding, deriving its name from Ethereum researchers Protolambda and Dankrad Fiest.
+The [Danksharding](https://medium.com/@kbaiiitmk/danksharding-the-next-leap-in-ethereums-scalability-journey-bdd147647c1f) refers to an updated sharding design. Danksharding supports rollups by providing a separate cheaper space for storing its data. The current sharding design, EIP-4844, known as Proto-Danksharding, is an intermediary version of Danksharding, deriving its name from Ethereum researchers Protolambda and Dankrad Fiest.
 
 ### EIP-4844: Shard Blob Transactions
 
 EIP-4844 introduces a new kind of transaction type that accepts “blobs” of data to be stored in the consensus client for a short time.
 
-Blob stands for “binary large objects”, which refer to dynamic memory spaces. A blob can store 4096 elements of 32 bytes each, with a long-term maximum of 16 blobs per block, thereby allowing 4096 * 32 bytes * 16 per block = 2 MiB per block maximum [2]. The maximum number of blobs allowed per block can initially be low and increase in future network upgrades [2].
+Blob stands for “binary large objects”, which refer to dynamic memory spaces. A blob can store 4096 elements of 32 bytes each, with a long-term maximum of 16 blobs per block, thereby allowing 4096 * 32 bytes * 16 per block = 2 MiB per block maximum [ref](https://www.eip4844.com/). The maximum number of blobs allowed per block can initially be low and increase in future network upgrades [ref](https://www.eip4844.com/).
 
 <div align="center">
 <img src="https://github.com/ananthanir/4844/assets/25743008/21c39d19-9d1a-497e-876a-2b8e6f4c1950" alt="Cartoon ProtoDanksharding" width="50%" height="50%">
@@ -46,7 +46,7 @@ The rollup requires the data stored in the blob to verify transaction execution.
 <img src="https://github.com/ananthanir/4844/assets/25743008/f4b694cd-5ddc-41d6-aee5-1a1c53bace86" width="80%" height="80%">
 </div>
 
-Did you know the blob storage cost is measured using a separate metering mechanism? This is called data gas; where 1 byte = 1 data gas that will be priced using a specific pricing logic. This price is lower compared to the normal gas price reducing the transaction cost. The rollups are expected to post a commitment to their transaction data on-chain and the data itself within the blobs. The commitment will be accessible to EVM and persist, whereas the transaction data in the blobs will be periodically pruned. If blob data is to be stored forever, it will shoot up the storage requirements of the consensus client. Since the blob data is non-persistant, the storage cost is also lower.
+Did you know the blob storage cost is measured using a separate metering mechanism? This is called data gas; where 1 byte = 1 data gas that will be priced using a specific pricing logic. This price is lower compared to the normal [gas](https://medium.com/@kbaiiitmk/how-the-gas-fuels-ethereum-blockchain-84dce1f0c7c7) price reducing the transaction cost. The rollups are expected to post a commitment to their transaction data on-chain and the data itself within the blobs. The commitment will be accessible to EVM and persist, whereas the transaction data in the blobs will be periodically pruned. If blob data is to be stored forever, it will shoot up the storage requirements of the consensus client. Since the blob data is non-persistant, the storage cost is also lower.
 
 ## How can the Blobs be Verified?
 
@@ -74,7 +74,7 @@ The illustration corresponds to a simplified explanation for a beginner-level re
 
 ## Dencun Upgrade- Shipping the Blobs to the Ethereum Mainnet
 
-The Dencun hard fork was successfully activated at Ethereum block [19426589](https://etherscan.io/block/19426589), proposed on slot [8626178](https://beaconscan.com/slot/8626178), epoch [269568](https://beaconscan.com/epoch/269568), at 13:55 UTC, and finalized at 14:10 UTC. Now the new upgrade is intended to improve the Ethereum blockchain, including lowering fees, non-persistent storage options and faster transactions.
+The [Dencun](https://medium.com/@kbaiiitmk/dencun-upgrade-goes-live-read-on-proto-danksharding-and-more-01b495ac8e32) hard fork was successfully activated at Ethereum block [19426589](https://etherscan.io/block/19426589), proposed on slot [8626178](https://beaconscan.com/slot/8626178), epoch [269568](https://beaconscan.com/epoch/269568), at 13:55 UTC, and finalized at 14:10 UTC. Now the new upgrade is intended to improve the Ethereum blockchain, including lowering fees, non-persistent storage options and faster transactions.
 
 ## What is Dencun?
 Dencun is a name that denotes a set of upgrades to the consensus and execution layers. The consensus layer updates are called [Deneb](https://github.com/ethereum/consensus-specs/blob/dev/specs/deneb/fork.md), and the execution layer updates are called [Cancun](https://github.com/ethereum/execution-specs/blob/master/network-upgrades/mainnet-upgrades/cancun.md). The most important EIP in the Dencun upgrade was EIP-4844-ShardBlob Transactions.
@@ -126,7 +126,7 @@ As per the blob size restrictions, a block can accommodate a maximum of 6 blobs,
 <img src="https://github.com/ananthanir/4844-data-challenge/assets/25743008/65be1cd9-c379-42c0-a250-af7a89d0b207" width="80%" height="80%">
 </div>
 
-To get a detailed view of blob usage per block, kindly check the graphs available at <link>. 
+To get a detailed view of blob usage per block, kindly check the graphs available [here](https://colab.research.google.com/drive/1z8TnAnyWbbYljQJQpC-JJEDWNhwApUtJ?usp=sharing). 
 
 Most of the blocks were only filled till the target capacity of 3 blobs, leaving the excess_blob_gas field as zero. The occasional blocks filled till the full blob-capacity of 6 blobs raises the base fee which discourages adjacent blocks from using the blob capacity beyond the targeted limit.
 
@@ -166,11 +166,4 @@ Though the blob allows more extensive storage at lower cost, the current inclusi
 The Dencun Upgrade signifies a massive jump in Ethereum’s attempts to become a scalable and cost-effective public blockchain. Proto-Danksharding will be a significant upgrade in Ethereum history. The above-mentioned analysis confirms the increase in the adoption of blobs. This broad adoption signifies the role of Ethereum as a settlement layer for L2 protocols.  Adjusting the blob base fee manages the dynamic blob inclusion rates and helps avoid network congestion. 
   
 The adoption of 4844 can reduce transaction costs and improve network throughput and scalability. EIP-4844, along with the other updates collectively, is expected to cause an increase in the user base of Ethereum.
-
-
-## References
-1. https://ethglobal.com/talks/scaling-ethereum-summit-eip-4844-in-44-minutes-or-less-4n29r
-2. https://www.eip4844.com/
-3. https://a16zcrypto.com/posts/article/an-overview-of-danksharding-and-a-proposal-for-improvement-of-das/
-4. [https://notes.ethereum.org/@vbuterin/blob_transactions_simpl](https://notes.ethereum.org/@vbuterin/blob_transactions_simple)
 </div>
