@@ -44,6 +44,7 @@ The rollup requires the data stored in the blob to verify transaction execution.
 
 <div align="center">
 <img src="https://github.com/Kerala-Blockchain-Academy/4844-data-challenge/assets/25743008/59376767-fdc7-4e37-890e-57142e86f562" width="80%" height="80%">
+</div>
 
 Did you know the blob storage cost is measured using a separate metering mechanism? This is called data gas; where 1 byte = 1 data gas that will be priced using a specific pricing logic. This price is lower compared to the normal [gas](https://medium.com/@kbaiiitmk/how-the-gas-fuels-ethereum-blockchain-84dce1f0c7c7) price reducing the transaction cost. The rollups are expected to post a commitment to their transaction data on-chain and the data itself within the blobs. The commitment will be accessible to EVM and persist, whereas the transaction data in the blobs will be periodically pruned. If blob data is to be stored forever, it will shoot up the storage requirements of the consensus client. Since the blob data is non-persistant, the storage cost is also lower.
 
