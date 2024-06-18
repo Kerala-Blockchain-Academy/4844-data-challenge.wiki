@@ -151,7 +151,7 @@ Within the first month itself all major L2 providers such as Base, Arbitrum, OP 
 The following figure shows the overall blob submission to the Ethereum mainnet by various L2 providers.
 
 <div align="center">
-<img src="https://github.com/ananthanir/4844-data-challenge/assets/25743008/6a3e33a9-a4d3-463f-bfce-bece21c223a5" width="60%" height="60%">
+<img src="https://github.com/Kerala-Blockchain-Academy/4844-data-challenge/assets/25743008/1571ba23-82c7-4dbb-b084-fdc692271f51" width="60%" height="60%">
 </div>
 
 ### Gas usage Vs Blob gas usage
